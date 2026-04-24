@@ -4,6 +4,8 @@
 
 This project evaluates McDonald's performance across the United States using the **4 Ps marketing framework** (Product, Price, Place, Promotion) and assesses the feasibility of expansion into **Dubai** through a **PESTEL analysis**. The goal is to identify profitability drivers, regional strengths, and actionable strategies for sustainable growth.
 
+**Tools** - Tableau, Microsoft Excel, Microsoft PowerPoint
+
 ## Table of Contents
 
 1. [Objectives](#objectives)
